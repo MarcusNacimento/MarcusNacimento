@@ -10,6 +10,8 @@ Sou o Marcus, desenvolvedor Full-Stack com experiência em Inteligência Artific
 
 🤖 Tenho experiência em desenvolvimento com IA
 
+🔄 Tenho experiência em migração de sistemas com automação por IA
+
 ## 🛠️ Tecnologias
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
